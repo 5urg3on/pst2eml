@@ -53,6 +53,8 @@ Example:
 python3 pst2eml.py oracoutlook.pst
 ```
 
+* ![Convert Succesful](pst2eml.png)
+
 * Output emails will be in the `eml_output` folder.
 * Folder structure from the PST is preserved, e.g.:
 
